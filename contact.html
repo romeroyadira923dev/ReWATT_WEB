@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — ReWATT</title>
+  <meta name="description" content="Write to us to learn more about ReWATT, collaborate with the project or take part in staff exchanges between Europe and Latin America.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">Re<span>WATT</span></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="project.html">The project</a>
+      <a href="consortium.html">Consortium</a>
+      <a href="impact.html">Impact</a>
+      <a class="active" href="contact.html">Contact</a>
+      <a class="lang-switch" href="../es/contacto.html">ES</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow" style="color:var(--copper)">Contact</span>
+    <h1>Get in touch</h1>
+    <p>If you would like to learn more about ReWATT, collaborate with the project or take part in staff exchanges, please write to us.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container two-col">
+    <div>
+      <h2>What you can write to us about</h2>
+      <ul class="clean">
+        <li>General information about the project.</li>
+        <li>Collaboration with industrial partners or public authorities.</li>
+        <li>Participation in staff exchanges and mobility.</li>
+        <li>Press and dissemination.</li>
+      </ul>
+      <div class="contact-box" style="margin-top:1.5rem">
+        <dl>
+          <dt>Email</dt>
+          <dd>[pending: project contact email]</dd>
+          <dt>Postal address</dt>
+          <dd>[pending: postal address]</dd>
+          <dt>Office hours</dt>
+          <dd>Monday to Friday, 9:00 – 18:00 (CET)</dd>
+        </dl>
+      </div>
+    </div>
+
+    <form class="form" id="contactForm" novalidate>
+      <div class="row">
+        <div class="field">
+          <label for="name">Name<span class="req" aria-hidden="true">*</span></label>
+          <input id="name" name="name" type="text" autocomplete="name" required placeholder="Your name">
+          <span class="err">Required field.</span>
+        </div>
+        <div class="field">
+          <label for="email">Email address<span class="req" aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" required placeholder="name@domain.org">
+          <span class="err">Please enter a valid email address.</span>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="organisation">Organisation</label>
+          <input id="organisation" name="organisation" type="text" autocomplete="organization" placeholder="Optional">
+        </div>
+        <div class="field">
+          <label for="country">Country</label>
+          <input id="country" name="country" type="text" autocomplete="country-name" placeholder="Optional">
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="topic">Reason for contact<span class="req" aria-hidden="true">*</span></label>
+        <select id="topic" name="topic" required>
+          <option value="">Choose an option</option>
+          <option value="information">General information</option>
+          <option value="collaboration">Industrial or institutional collaboration</option>
+          <option value="mobility">Staff exchanges and mobility</option>
+          <option value="press">Press and dissemination</option>
+        </select>
+        <span class="err">Required field.</span>
+      </div>
+
+      <div class="field">
+        <label for="message">Message<span class="req" aria-hidden="true">*</span></label>
+        <textarea id="message" name="message" required minlength="10" placeholder="Tell us briefly what you need."></textarea>
+        <span class="hint">At least 10 characters.</span>
+        <span class="err">Please write at least 10 characters.</span>
+      </div>
+
+      <div class="check field" id="privacyField">
+        <input type="checkbox" id="privacy" name="privacy" required>
+        <label for="privacy" style="font-weight:400; color:inherit">I have read and accept the privacy policy and the processing of my data in order to answer this enquiry.</label>
+      </div>
+
+      <div class="form-foot">
+        <button type="submit" class="btn" id="submitBtn">
+          <span class="spinner" aria-hidden="true"></span>
+          <span>Send message</span>
+        </button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </div>
+
+      <p class="demo-note">Demo form: it validates the data and shows the confirmation, but nothing is sent yet. To receive messages by email, connect a sending service (e.g. Formspree or the project server endpoint).</p>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>© ReWATT · International project</span>
+    <span><a href="../es/contacto.html">Versión en español</a></span>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
